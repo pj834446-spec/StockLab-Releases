@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>StockLab</title>
+        <item>
+            <title>1.0</title>
+            <pubDate>Wed, 09 Dec 2026 17:10:35 +0100</pubDate>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://github.com/pj834446-spec/StockLab-Releases/releases/download/v1.0-1/StockLab-1.0-1.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/pj834446-spec/StockLab-Releases/releases/download/v1.0-1/StockLab-1.0-1.zip" length="7084741" type="application/octet-stream" sparkle:edSignature="xY3hiinsiz8FDEedcY/k6MYtZ1tio2q6e6pr+wI+/xA5syjQFOw9mdV3JiJ55Ld2B2Am3taRx6PhBCiM2VebCg=="/>
+        </item>
+    </channel>
+</rss>
