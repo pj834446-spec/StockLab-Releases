@@ -3,6 +3,15 @@
     <channel>
         <title>StockLab</title>
         <item>
+            <title>1.0.2</title>
+            <pubDate>Mon, 14 Dec 2026 09:25:55 +0100</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://github.com/pj834446-spec/StockLab-Releases/releases/download/v1.0.2-3/StockLab-1.0.2-3.md</sparkle:releaseNotesLink>
+            <enclosure url="https://github.com/pj834446-spec/StockLab-Releases/releases/download/v1.0.2-3/StockLab-1.0.2-3.zip" length="8277170" type="application/octet-stream" sparkle:edSignature="6FeBToNBjTWBG+62jAe7xH4BfOj6JwSx7+A9TDo8Ud3vyBb/QBLHJ+EWYrrmfvlvvY1AzPhdPXkA7L5JNKiaCw=="/>
+        </item>
+        <item>
             <title>1.0.1</title>
             <pubDate>Wed, 09 Dec 2026 17:44:54 +0100</pubDate>
             <sparkle:version>2</sparkle:version>
